@@ -1,0 +1,7 @@
+numpy==1.26.4
+torch==2.2.2
+# Optional when regenerating the cached prior with --chronos-model
+# chronos-forecasting==2.2.2
+# transformers==4.48.3
+# accelerate>=1.0,<2
+# pandas==2.2.3
